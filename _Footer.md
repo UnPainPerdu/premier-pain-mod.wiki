@@ -1,1 +1,1 @@
-tedt
+# [Back to home page](https://github.com/UnPainPerdu/premier-pain-mod/wiki)
