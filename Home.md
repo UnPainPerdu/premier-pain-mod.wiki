@@ -4,4 +4,4 @@
 ## Story : 
 A long time ago, a special villager was born. He worked a time as normal villager until a nightmare came to him : pillager. He saw every one died and did something no villager did before : he craft a sword and use it ! Considered as a marginal because it doesn't follow the divine rules, he traveled around the world and help other villages. Some villagers decide to follow him and break the divine rules, they considered him as the "Premier Pain" and form the group of the "Premiers Pains". Hero, adventurer, builder, they has begined to change the world and faced together against all kind of monster.
 ## Actual mod : 
-This mod add things related to this universe : blocks, items, biomes...
+This mod add things related to this universe : blocks, items, biomes... Check all the content at the right of this page! 
