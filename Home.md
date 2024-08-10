@@ -7,7 +7,7 @@ A long time ago, a special villager was born. He worked a time as normal village
 This mod add things related to this universe : blocks, items, biomes...
 ## Table of contents :
 - Blocks 
-  - All materials blocks
+  - [All materials blocks](https://github.com/UnPainPerdu/premier-pain-mod/wiki/All-materials-blocks)
     - Decorative blocks
       - Villager statue
       - Villager pedestal
