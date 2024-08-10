@@ -1,6 +1,6 @@
 # All materials blocks 
 
-## All blocks of this section can be craft in the villager workshop using one of ther blocks : 
+## All blocks of this section can be craft in the villager workshop using one of these blocks : 
 - All kind of wood planks
 - Cobblestone
 - Mossy cobblestone
@@ -31,3 +31,15 @@
 - Block of amethyst
 - Dripstone block
 - Bedrock (yes, very usefull entrie)
+
+## Table of contents for the all materials blocks :
+- Decorative blocks
+  - Villager statue
+  - Villager pedestal
+  - Villager brazero
+  - Villager table
+  - Villager chair
+  - Villager throne chair
+- Functional blocks
+  - Villager drawer
+  - Villager shelf
