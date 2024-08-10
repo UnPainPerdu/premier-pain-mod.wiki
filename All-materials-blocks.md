@@ -33,6 +33,9 @@
 - Bedrock (yes, very usefull entrie)
 
 ## Table of contents for the all materials blocks :
+`Definition : Decorative blocks = decoration which may have minor functionnalities`
+`Functional blocks = blocks with real functionnalities`
+
 - Decorative blocks
   - Villager statue
   - Villager pedestal
