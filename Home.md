@@ -19,6 +19,7 @@ This mod add things related to this universe : blocks, items, biomes...
       - Villager drawer
       - Villager shelf
   - Functional blocks
+    - Villager workshop
   - Decorative blocks
 - Items
   - Adventure items
