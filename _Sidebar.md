@@ -5,21 +5,21 @@
     - Decorative blocks
       - [Villager statue](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-statue)
       - [Villager pedestal](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-pedestal)
-      - Villager brazero
-      - Villager table
-      - Villager chair
-      - Villager throne chair
+      - [Villager brazero]()
+      - [Villager table]()
+      - [Villager chair]()
+      - [Villager throne chair]()
     - Functional blocks
-      - Villager drawer
-      - Villager shelf
+      - [Villager drawer]()
+      - [Villager shelf]()
   - Functional blocks
-    - Villager workshop
+    - [Villager workshop]()
   - Decorative blocks
 - Items
   - Adventure items
-     - Villager singign stone
+     - [Villager singign stone]()
 - Biomes
   - Overworld biomes
-     - Premier Pain ruins
+     - [Premier Pain ruins]()
 - Structures
 - Mobs
