@@ -21,7 +21,11 @@ This mod add things related to this universe : blocks, items, biomes...
   - Functional blocks
   - Decorative blocks
 - Items
+  - Adventure items
+     - Villager singign stone
 - Biomes
+  - Overworld biomes
+     - Premier Pain ruins
 - Structures
 
 
