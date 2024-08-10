@@ -2,5 +2,32 @@
 
 ## All blocks of this section can be craft in the villager workshop using one of ther blocks : 
 - All kind of wood planks
-- cobblestone
-- mossy cobblestone
+- Cobblestone
+- Mossy cobblestone
+- Andesite 
+- Diorite 
+- Granite 
+- Prismarine 
+- Blockstone
+- PurPur
+- Cobbled deepslate
+- Tuff
+- Packed mud
+- Sandstone and red sandstone
+- Block of quartz
+- Nether bricks
+- Basalt
+- End stone
+- Block of coal
+- Block of iron
+- Block of Gold
+- Block of redstone
+- Block of emerald
+- Block of diamond
+- Block of copper
+- Block of lapis lazuli
+- Block of netherite
+- Obsidian
+- Block of amethyst
+- Dripstone block
+- Bedrock (yes, very usefull entrie)
