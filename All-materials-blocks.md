@@ -1,5 +1,3 @@
-# All materials blocks 
-
 ## All blocks of this section can be craft in the villager workshop using one of these blocks : 
 - All kind of wood planks
 - Cobblestone
