@@ -9,7 +9,7 @@ This mod add things related to this universe : blocks, items, biomes...
 - Blocks 
   - [All materials blocks](https://github.com/UnPainPerdu/premier-pain-mod/wiki/All-materials-blocks)
     - Decorative blocks
-      - Villager statue
+      - [Villager statue](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-statue)
       - Villager pedestal
       - Villager brazero
       - Villager table
