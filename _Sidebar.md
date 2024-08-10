@@ -1,1 +1,1 @@
-test
+[Home](https://github.com/UnPainPerdu/premier-pain-mod/wiki)
