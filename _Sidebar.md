@@ -1,6 +1,5 @@
-[Home](https://github.com/UnPainPerdu/premier-pain-mod/wiki)
-
-## Table of contents :
+# Table of contents :
+- [Home](https://github.com/UnPainPerdu/premier-pain-mod/wiki)
 - Blocks 
   - [All materials blocks](https://github.com/UnPainPerdu/premier-pain-mod/wiki/All-materials-blocks)
     - Decorative blocks
