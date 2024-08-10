@@ -4,7 +4,7 @@
   - [All materials blocks](https://github.com/UnPainPerdu/premier-pain-mod/wiki/All-materials-blocks)
     - Decorative blocks
       - [Villager statue](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-statue)
-      - Villager pedestal
+      - [Villager pedestal](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-pedestal)
       - Villager brazero
       - Villager table
       - Villager chair
