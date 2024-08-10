@@ -6,4 +6,5 @@ A long time ago, a special villager was born. He worked a time as normal village
 ## Actual mod : 
 This mod add things related to this universe : blocks, items, biomes...
 ## Table of contents :
-* Blocks
+- Blocks 
+
