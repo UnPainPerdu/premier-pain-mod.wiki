@@ -5,7 +5,7 @@ This is a simple block which allow player to sit on it
 
 ## How to use :
 
-Just right click with an item to sit !
+Just right click to sit !
 
 ## Craft : 
 
