@@ -1,6 +1,6 @@
 ## Description : 
 
-It's a 2 width blocks which is use as the crafting table for all materails blocks
+This is a 2 width blocks which is use as the crafting table for all materails blocks
 
 ## Craft : 
 
