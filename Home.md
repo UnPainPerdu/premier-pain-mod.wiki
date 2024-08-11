@@ -1,4 +1,3 @@
-# !!! currently in wip !!!
 # !!! I'm not an expert in english so error may occur !!!
 # Welcome to the Premier Pain Mod wiki!
 ## Story : 
