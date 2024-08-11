@@ -1,5 +1,5 @@
 ## All blocks of this section can be craft in the villager workshop using one of these blocks : 
-- All kind of wood planks
+- All kind of wood planks (1.21)
 - Cobblestone
 - Mossy cobblestone
 - Andesite 
