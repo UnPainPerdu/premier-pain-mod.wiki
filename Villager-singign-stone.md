@@ -20,6 +20,6 @@ With the effect "Hero of villagers" (rename of the vanilla hero of the villager)
 
 ### Madness: 
 - Music : Play a part of the boss music of Malenia from EldenRing (Will be villagerified but my mic is to bad to record something with decent quality).
-- Event : Set the player on fire, spawn fire particule and five strenght 6 for 10 secounds
+- Event : Set the player on fire, spawn fire particule and give strenght 6 for 10 secounds
 
 ## Some Screenshot : 
