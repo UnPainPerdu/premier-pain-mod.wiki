@@ -12,7 +12,7 @@ With the effect "Hero of villagers" (rename of the vanilla hero of the villager)
 
 ### Liberty : 
 - Music : Play a part of "[A Cup Of Liber-Tea](https://www.youtube.com/watch?v=R5hCkh2AH58)" from [Helldiver 2](https://store.steampowered.com/app/553850/HELLDIVERS_2/) villagerified.
-- Event : fall a drop pod on the current pos of the player and drop an emerald.
+- Event : fall a drop pod on the current pos of the player and drop an emerald. (Yes it hurts if it falls on you)
 
 ### Digging : 
 - Music : Play a part of "[Diggy diggy hole](https://www.youtube.com/watch?v=ytWz0qVvBZ0)" from [The Yogscast](https://www.youtube.com/@yogscast) villagerified.
