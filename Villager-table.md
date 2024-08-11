@@ -40,7 +40,7 @@ See [All materials blocks](https://github.com/UnPainPerdu/premier-pain-mod/wiki/
 
 ![9x9_villager_table_carpeted](https://github.com/user-attachments/assets/4fa45f57-90e3-4384-a9e3-4fa5185f1ceb)
 
-- All avaible villager pedestal : 
+- All avaible villager table : 
 
 ![all_material_1](https://github.com/user-attachments/assets/5b757bc7-6ad3-4883-a174-a067a9185e61)
 
