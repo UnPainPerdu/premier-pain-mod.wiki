@@ -21,5 +21,7 @@
 - Biomes
   - Overworld biomes
      - [Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain_ruins)
+  - Overworld structures
+     - [Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain-temple)
 - Structures
 - Mobs
