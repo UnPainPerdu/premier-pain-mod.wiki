@@ -15,6 +15,9 @@
   - Functional blocks
     - [Villager workshop](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-workshop)
   - Decorative blocks
+  - Flowers
+    - [Civilizations flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Civilizations-flower)
+    - [Ruins flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Ruins-flower)
 - Items
   - Adventure items
      - [Villager singign stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singign-stone)
