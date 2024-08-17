@@ -3,7 +3,7 @@
 This is a flower which only spawn in [Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain-ruins)
 
 ## Use : 
-It can be craft into ![brown dye](https://minecraft.wiki/w/Brown_Dye)
+It can be craft into [brown dye](https://minecraft.wiki/w/Brown_Dye)
 
 ## Some Screenshot :
 ![potted_ruins_flowe](https://github.com/user-attachments/assets/c47d09c0-9ca0-4de8-9bb4-f0206e5032bd)
