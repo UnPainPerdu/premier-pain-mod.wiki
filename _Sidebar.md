@@ -20,7 +20,7 @@
      - [Villager singign stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singign-stone)
 - Biomes
   - Overworld biomes
-     - [Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain_ruins)
+     - [Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain-ruins)
   - Overworld structures
      - [Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain-temple)
 - Structures
