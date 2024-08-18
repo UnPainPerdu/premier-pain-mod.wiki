@@ -1,4 +1,4 @@
-## All blocks of this section can be craft in the villager workshop using one of these blocks : 
+## All blocks of this section can be craft in the [villager workshop](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-workshop) using one of these blocks : 
 - All kind of wood planks (1.21)
 - Cobblestone
 - Mossy cobblestone
