@@ -24,7 +24,7 @@ With the effect "Hero of villagers" (rename of the vanilla hero of the villager)
 
 ## Generation : 
 
-All the villager singing stone as a small chance of spawn in all villager house chest.
+All the villager singing stone as a small chance of spawn in all villager house chest and an highest chance in Premier Pain temple.
 
 ## Some Screenshot : 
 - The items : 
