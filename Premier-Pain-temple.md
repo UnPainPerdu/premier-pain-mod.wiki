@@ -1,7 +1,7 @@
 ## Description : 
 This is a structure spawning only in [Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain-ruins)
 
-Chests in it have high spawn rate of villager singing stone
+Chests in it have high spawn rate of [villager singing stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singing-stone)
 
 ## Some Screenshot : 
 
