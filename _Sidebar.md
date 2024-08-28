@@ -20,7 +20,7 @@
     - [Ruins flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Ruins-flower)
 - Items
   - Adventure items
-     - [Villager singign stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singign-stone)
+     - [Villager singing stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singing-stone)
 - Biomes
   - Overworld biomes
      - [Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain-ruins)
