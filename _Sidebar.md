@@ -5,7 +5,7 @@
     - Decorative blocks
       - [Villager statue](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-statue)
       - [Villager pedestal](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-pedestal)
-      - [Villager brazero](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-brazero)
+      - [Villager brazier](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-brazier)
       - [Villager table](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-table)
       - [Villager chair](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-chair)
       - [Villager throne chair](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-throne-chair)
