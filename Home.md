@@ -1,4 +1,5 @@
 # !!! I'm not an expert in english so error may occur !!!
+# !!! if a link get you back here, this means the page is not finished yet !!!
 # Welcome to the Premier Pain Mod wiki!
 ![imagePresHD](https://github.com/user-attachments/assets/6e1a3926-7b13-4ac2-882d-80165844c979)
 ## Story : 
