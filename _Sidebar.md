@@ -10,6 +10,8 @@
       - [Villager chair](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-chair)
       - [Villager throne chair](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-throne-chair)
       - [Villager shelf](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-shelf)
+      - [Villager couch](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-couch)
+      - [Villager bench](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-bench)
     - Functional blocks
       - [Villager drawer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-drawer)
   - Functional blocks
