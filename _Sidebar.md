@@ -15,15 +15,19 @@
   - Functional blocks
     - [Villager workshop](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-workshop)
   - Decorative blocks
-  - Flowers
-    - [Civilizations flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Civilizations-flower)
-    - [Ruins flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Ruins-flower)
+  - Vegetation
+     - Flowers
+       - [Civilizations flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Civilizations-flower)
+       - [Ruins flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Ruins-flower)
+       - [Curiosity flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Curiosity-flower)
 - Items
   - Adventure items
      - [Villager singing stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singing-stone)
-- Biomes
+- World generation
   - Overworld biomes
-     - [Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain-ruins)
+     - [Forest Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-ruins)
+     - [Sand desert Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-desert-Premier-Pain-ruins)
+     - [Swamp Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Swamp-Premier-Pain-ruins)
   - Overworld structures
      - [Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain-temple)
 - Structures
