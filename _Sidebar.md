@@ -29,6 +29,6 @@
      - [Sand desert Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-desert-Premier-Pain-ruins)
      - [Swamp Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Swamp-Premier-Pain-ruins)
   - Overworld structures
-     - [Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain-temple)
-- Structures
-- Mobs
+     - [Forest Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-temple)
+     - [Sand desert Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-desert-Premier-Pain-temple)
+     - [Swamp Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Swamp-Premier-Pain-temple)
