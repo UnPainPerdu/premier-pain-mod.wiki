@@ -22,6 +22,11 @@
        - [Civilizations flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Civilizations-flower)
        - [Ruins flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Ruins-flower)
        - [Curiosity flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Curiosity-flower)
+     - Tall grass
+       - [Dead tall grass](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Dead-tall-grass)
+       - [Sky-spears](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sky-spears)       
+     - Misc
+       - [Flowered cactus](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Flowered-cactus)
 - Items
   - Adventure items
      - [Villager singing stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singing-stone)
