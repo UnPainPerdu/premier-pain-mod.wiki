@@ -35,8 +35,8 @@
 - World generation
   - Overworld biomes
      - [Forest Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-ruins)
-     - [Sand desert Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-desert-Premier-Pain-ruins)
-     - [Swamp Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Swamp-Premier-Pain-ruins)
+     - [Sand desert Premier  Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-desert-Premier-Pain-ruins)
+     - [Swamp Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Swamp-Premier-Pain-ruins)
   - Overworld structures
      - [Forest Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-temple)
      - [Sand desert Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-desert-Premier-Pain-temple)
