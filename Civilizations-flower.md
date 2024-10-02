@@ -1,6 +1,6 @@
 ## Description : 
 
-This is a flower which only spawn in [Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Premier-Pain-ruins)
+This is a flower which only spawn in [Forest Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-ruins)
 
 ## Use : 
 
