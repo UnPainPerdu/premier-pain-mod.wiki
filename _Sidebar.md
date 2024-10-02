@@ -25,6 +25,8 @@
      - Tall grass
        - [Dead tall grass](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Dead-tall-grass)
        - [Sky-spears](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sky-spears)       
+     - Dead bush
+       - [Dead ruins flower](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Dead_ruins_flower)
      - Misc
        - [Flowered cactus](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Flowered-cactus)
 - Items
