@@ -5,7 +5,8 @@ This is a cactus with arms and flower wich spawn in [Desert sand Premier Pain ru
 ## Use : 
 
 The block itself can be smelt into [green dye](https://minecraft.wiki/w/Green_Dye),
-the flower wich grow at the top of the arms can be potted and will have more use in the future
+the flower wich grow at the top of the arms,
+ can be potted and will have more use in the future
 
 
 ## Some Screenshot :
