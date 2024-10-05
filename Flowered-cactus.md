@@ -1,6 +1,6 @@
 ## Description : 
 
-This is a cactus with arms and flower wich spawn in [Desert sand Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Desert-sand-Premier-Pain-ruins)
+This is a cactus with arms and flower wich spawn in [sand desert Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-desert-Premier-Pain-ruins)
 
 ## Use : 
 
