@@ -19,9 +19,9 @@
   - Decorative blocks
   - Vegetation
      - Flowers
-       - [Civilizations flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Civilizations-flower)
-       - [Ruins flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Ruins-flower)
-       - [Curiosity flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Curiosity-flower)
+       - [Civilizations flower](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Civilizations-flower)
+       - [Ruins flower](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Ruins-flower)
+       - [Curiosity flower](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Curiosity-flower)
      - Tall grass
        - [Dead tall grass](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Dead-tall-grass)
        - [Sky-spears](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sky-spears)       
