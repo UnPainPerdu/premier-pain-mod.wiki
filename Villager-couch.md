@@ -1,6 +1,6 @@
 ## Description : 
 
-This is a block wich is sitable and chnage its shape if other same block is place next to him with same direction
+This is a block wich is sitable and change its shape if other same block is place next to him with same direction
 
 ## How to use :
 
