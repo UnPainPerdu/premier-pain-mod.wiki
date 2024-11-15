@@ -3,7 +3,7 @@
 This is a tall grass which only spawn in [Swamp Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Swamp-Premier-Pain-ruins)
 Sometime, a flower can grow on the top of this plant.
 
-You can replant it to grow another sky spears or use it to craft a [sky spears fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sky-spears-fruit)
+You can replant it to grow another sky spears or use it to craft a [sky spears fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit)
 
 ## Use : 
 
