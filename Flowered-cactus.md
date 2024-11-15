@@ -6,7 +6,7 @@ This is a cactus with arms and flower wich spawn in [sand desert Premier Pain ru
 
 The block itself can be smelt into [green dye](https://minecraft.wiki/w/Green_Dye),
 the flower, wich grow at the top of the arms,
- can be potted and will have more use in the future
+ can be potted and can be crafted into [cactus flower fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit)
 
 
 ## Some Screenshot :
