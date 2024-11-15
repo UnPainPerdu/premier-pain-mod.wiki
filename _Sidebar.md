@@ -32,6 +32,9 @@
 - Items
   - Adventure items
      - [Villager singing stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singing-stone)
+  - Food
+     - [Stew](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Stew)
+     - [Fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit)
 - World generation
   - Overworld biomes
      - [Forest Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-ruins)
