@@ -1,6 +1,6 @@
 ## Description : 
 
-This is a tall grass which only spawn in [old great field](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-great-field)
+This is a tall grass which only spawn in [old great field](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-great-field-biome)
 
 ## Use : 
 
