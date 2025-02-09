@@ -34,6 +34,8 @@
        - [Flowered cactus](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Flowered-cactus)
      - Tree
        - [Mountain currant](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Mountain-currant-tree)
+     - Crop
+       - [JellyShroom](https://github.com/UnPainPerdu/premier-pain-mod/wiki/JellyShroom)
 - Items
   - Adventure items
      - [Villager singing stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singing-stone)
