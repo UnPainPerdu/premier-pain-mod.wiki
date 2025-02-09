@@ -1,6 +1,6 @@
 ## Description : 
 
-This is a block wich can craft water and items into [Beer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer) !.
+This is a block wich can craft water and items into [Beer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer) !
 
 ## How to use :
 
