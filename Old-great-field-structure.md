@@ -3,7 +3,7 @@ This is a structure spawning only in [Old Great Field](https://github.com/UnPain
 
 Chests in gave lots of food!
 
-You can find in these ruins the [jellyshroom](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) too!
+You can find in these ruins the [JellyShroom](https://github.com/UnPainPerdu/premier-pain-mod/wiki/JellyShroom) too!
 
 ## Some Screenshot : 
 ![01](https://github.com/user-attachments/assets/193a4e40-ee4e-4288-8a19-8128c69e1fec)
