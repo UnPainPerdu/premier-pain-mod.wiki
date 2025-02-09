@@ -14,7 +14,7 @@
       - [Villager bench](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-bench)
     - Functional blocks
       - [Villager drawer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-drawer)
-      - [Villager srewing station](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-brewing-station)
+      - [Villager brewing station](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-brewing-station)
       - [Villager musical fridge](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-musical-fridge)
   - Functional blocks
     - [Villager workshop](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-workshop)
