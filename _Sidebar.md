@@ -40,6 +40,7 @@
   - Food
      - [Stew](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Stew)
      - [Fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit)
+  - [Beer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer)
 - World generation
   - Overworld biomes
      - [Forest Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-ruins)
