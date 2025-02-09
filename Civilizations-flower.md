@@ -6,7 +6,7 @@ This is a flower which only spawn in [Forest Premier Pain ruins](https://github.
 
 It can be craft into [orange dye](https://minecraft.wiki/w/Orange_Dye)
 
-it will be usefull in the future !
+This is the main ingredient of all [Beers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer)!
 
 ## Farming : 
 
