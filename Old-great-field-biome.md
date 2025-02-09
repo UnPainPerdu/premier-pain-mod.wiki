@@ -4,7 +4,7 @@ This is a sufarce biome with [old wild wheat](https://github.com/UnPainPerdu/pre
 Some [mountain currant tree](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-great-field-structure) grow in this region too.
 
 ## Structure : 
-- [Old Great Field structure](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-great-field-structure)
+- [Old Great Field structure](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Mountain-currant-tree)
 
 ## Some Screenshot : 
 
