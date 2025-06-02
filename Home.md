@@ -1,3 +1,6 @@
+# !!!!! OUTDATED, WILL be REWORKED INT FUTURE !!!!!
+
+
 # !!! I'm not an expert in english so error may occur !!!
 # !!! if a link get you back here, this means the page is not finished yet !!!
 # Welcome to the Premier Pain Mod wiki!
