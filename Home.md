@@ -1,4 +1,4 @@
-# !!!!! OUTDATED, WILL be REWORKED INT FUTURE !!!!!
+# !!!!! OUTDATED, WILL BE REWORKED IN FUTURE !!!!!
 
 
 # !!! I'm not an expert in english so error may occur !!!
