@@ -10,7 +10,7 @@ This mod is everything I want to add to Minecraft.
 
 It adds blocks, beers, food, vegetation, biomes, adventure items and more !
 
-Check the table contents on the right of the page !
+Check the contents table on the right of the page !
 ## Who are the Premier Pain ?
 
 Premier Pain is a villager philosophy which come from the first villager who craft more than some bread and became an adventurer. He was the first to protect his village and lead the way for better days.
