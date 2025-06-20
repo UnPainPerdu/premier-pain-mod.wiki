@@ -1,7 +1,7 @@
 # Overworld biomes table :
 
 - [Forest Premier Pain Ruins](#forest-ruins)
-- [Sand DesertPremier Pain Ruins](#sand-desert-ruins)
+- [Sand Desert Premier Pain Ruins](#sand-desert-ruins)
 - [Swamp Premier Pain Ruins](#swamp-ruins)
 - [Old Great Field](#great-field)
 - [Jungle Premier Pain Ruins](#jungle-ruins)
