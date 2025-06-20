@@ -11,7 +11,7 @@
 <h2 id=forest-temple>Forest Premier Pain Temple</h2>
 
 ## Description : 
-This is a structure spawning only in [Forest Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes#forest-ruins)
+This is a structure spawning only in [Forest Premier Pain ruins](/wiki/Overworld-biomes#forest-ruins)
 
 Chests in it have high spawn rate of [villager singing stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singing-stone)
 
