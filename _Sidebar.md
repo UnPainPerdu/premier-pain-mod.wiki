@@ -1,4 +1,4 @@
-# Table of contents :
+# Contents Table :
 - [Home](https://github.com/UnPainPerdu/premier-pain-mod/wiki)
 - Blocks 
   - [All materials blocks](https://github.com/UnPainPerdu/premier-pain-mod/wiki/All-materials-blocks)
