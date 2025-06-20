@@ -56,8 +56,6 @@ This is a structure spawning only in [Old Great Field](./Overworld-biomes#great-
 
 This is an really old village, most of the buildings are gone but you can still find some ruins
 
-You can find in these ruins the [JellyShroom](https://github.com/UnPainPerdu/premier-pain-mod/wiki/JellyShroom) too!
-
 ## Some Screenshot : 
 ![01](https://github.com/user-attachments/assets/55c2f00d-b4d0-4152-8714-992c816452bb)
 
