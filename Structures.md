@@ -19,11 +19,7 @@ Chests in it have high spawn rate of [villager singing stone](https://github.com
 
 ![01](https://github.com/user-attachments/assets/8c636da2-87ea-4b2c-80f2-0456ab00bf9b)
 
-![02](https://github.com/user-attachments/assets/5a123804-4ee5-4b5e-938c-45c31cced7b8)
-
-![03](https://github.com/user-attachments/assets/11e0889d-115b-4d12-9e2b-6e82d67f53d9)
-
-![04](https://github.com/user-attachments/assets/47ed447d-f709-4654-9278-7d38b17d8bc3)
+![02](https://github.com/user-attachments/assets/11e0889d-115b-4d12-9e2b-6e82d67f53d9)
 
 -----------------------------------------
 
@@ -37,7 +33,3 @@ Chests in it have high spawn rate of [villager singing stone](https://github.com
 ## Some Screenshot : 
 
 ![01](https://github.com/user-attachments/assets/fa10cc7d-63d3-4c38-8fad-cbf05101ce1d)
-
-![02](https://github.com/user-attachments/assets/96e5b421-787a-4a97-b940-497ee065ab8f)
-
-![03](https://github.com/user-attachments/assets/ec99546d-7709-4c6f-87e0-b635f0028fa7)
