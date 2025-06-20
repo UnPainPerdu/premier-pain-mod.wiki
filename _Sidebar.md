@@ -44,12 +44,12 @@
      - [Fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit)
   - [Beer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer)
 - World generation
-  - Overworld biomes
+  - [Overworld biomes](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes)
      - [Forest Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-ruins)
      - [Sand desert Premier  Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-desert-Premier-Pain-ruins)
      - [Swamp Premier Pain ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Swamp-Premier-Pain-ruins)
      - [Old Great Field](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-great-field-biome)
-  - Overworld structures
+  - [Structures](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Structures)
      - [Forest Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-temple)
      - [Sand desert Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-desert-Premier-Pain-temple)
      - [Swamp Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Swamp-Premier-Pain-temple)
