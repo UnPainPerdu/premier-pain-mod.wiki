@@ -2,7 +2,7 @@
 
 - [Forest Premier Pain Temple](#forest-temple)
 - [Sand Desert Premier Pain Temple](#sand-desert-temple)
-- [Swamp Premier Pain Ruins](#swamp-ruins)
+- [Swamp Premier Pain temple](#swamp-temple)
 - [Old Great Field](#great-field)
 - [Jungle Premier Pain Ruins](#jungle-ruins)
 
@@ -13,7 +13,7 @@
 ## Description : 
 This is a structure spawning only in [Forest Premier Pain ruins](./Overworld-biomes#forest-ruins)
 
-Chests in it have high spawn rate of [villager singing stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singing-stone)
+Inspired by Greek Temple, it has loot but don't be eaten by zombies
 
 ## Some Screenshot : 
 
@@ -28,8 +28,21 @@ Chests in it have high spawn rate of [villager singing stone](https://github.com
 ## Description : 
 This is a structure spawning only in [Sand desert Premier Pain ruins](./Overworld-biomes#sand-desert-ruins)
 
-Chests in it have high spawn rate of [villager singing stone](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-singing-stone)
+Inspired by Aztec Temple, it has loot but don't be eaten by desert zombies
 
 ## Some Screenshot : 
 
 ![01](https://github.com/user-attachments/assets/fa10cc7d-63d3-4c38-8fad-cbf05101ce1d)
+
+-----------------------------------------
+
+<h2 id=swamp-temple>Swamp Premier Pain Temple</h2>
+
+## Description : 
+This is a structure spawning only in [Swamp Premier Pain ruins](./Overworld-biomes#swamp-ruins)
+
+Inspired by [Mons belfry](https://en.wikipedia.org/wiki/Belfry_of_Mons), it has loot but it's defend by illagers
+
+## Some Screenshot : 
+
+![01](https://github.com/user-attachments/assets/5e0587d0-8300-4da2-92b0-29c9046a5bf4)
