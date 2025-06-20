@@ -41,7 +41,7 @@ Inspired by Aztec Temple, it has loot but don't be eaten by desert zombies
 ## Description : 
 This is a structure spawning only in [Swamp Premier Pain ruins](./Overworld-biomes#swamp-ruins)
 
-Inspired by [Mons belfry](https://en.wikipedia.org/wiki/Belfry_of_Mons), it has loot but it's defend by illagers
+Inspired by [Mons belfry](https://en.wikipedia.org/wiki/Belfry_of_Mons), it has loot but it's repaired and defended by illagers
 
 ## Some Screenshot : 
 
