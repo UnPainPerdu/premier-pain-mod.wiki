@@ -46,7 +46,3 @@
 - World generation
   - [Overworld biomes](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes)
   - [Structures](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Structures)
-     - [Forest Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-temple)
-     - [Sand desert Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-desert-Premier-Pain-temple)
-     - [Swamp Premier Pain temple](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Swamp-Premier-Pain-temple)
-     - [Old Great Field](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-great-field-structure)
