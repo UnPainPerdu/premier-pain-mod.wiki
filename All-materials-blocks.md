@@ -13,3 +13,13 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 # All Materials Blocks List :
 
 <h2 id=villager-statue>Villager Statue</h2>
+
+## Description : 
+
+This is a 2 height decorative block 
+
+## Some Screenshot :
+- The block in game : 
+ 
+![01](https://github.com/user-attachments/assets/00d33aa1-a4cd-4ded-bc18-068cddb06922)
+
