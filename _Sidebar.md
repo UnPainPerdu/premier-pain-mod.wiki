@@ -2,7 +2,6 @@
 - [Home](https://github.com/UnPainPerdu/premier-pain-mod/wiki)
 - Blocks 
   - [All materials blocks](https://github.com/UnPainPerdu/premier-pain-mod/wiki/All-materials-blocks)
-  - Decorative blocks
   - Vegetation
      - Flowers
        - [Civilizations flower](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Civilizations-flower)
