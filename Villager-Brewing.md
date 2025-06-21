@@ -4,6 +4,5 @@ This is the carfting type to craft [beers](https://github.com/UnPainPerdu/premie
 
 ## Craft of the block: 
 
-Check [Villager Workshoping](./Villager-Workshoping) and [All materials blocks](./All-materials-blocks#villager-brewing-station)
-
+Check [Villager Workshoping](./Villager-Workshoping) and [villager brewing station](./All-materials-blocks#villager-brewing-station)
 
