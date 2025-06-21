@@ -18,6 +18,7 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 - [Villager Drawer](#villager-drawer)
 - [Villager Bench](#villager-bench)
 - [Villager Couch](#villager-couch)
+- [Villager Brewing Station](#villager-brewing-station)
 
 # All Materials Blocks List :
 
@@ -240,3 +241,23 @@ Right click with a dye to change the carpet color
 - Player sitting : 
 
 ![04](https://github.com/user-attachments/assets/b0cdd90f-ef2b-4514-bed9-fdbb15f168e1)
+
+--------------------------------------------------
+
+<h2 id=villager-brewing-station>Villager Brewing Station</h2>
+
+### Description : 
+
+This is a block wich can craft water and items into [Beer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer) !
+
+### How to use :
+
+Just right click on it to open the menu of the block
+
+### Screenshot : 
+
+![01](https://github.com/user-attachments/assets/0d23bcfe-057c-4dc8-8a9a-b1951708ffbc)
+
+- With Pain Dieux in it :
+
+![02](https://github.com/user-attachments/assets/717dc7ff-b9af-46b1-80c3-3d6b862959c4)
