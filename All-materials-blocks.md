@@ -11,6 +11,7 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 - [Villager Statue](#villager-statue)
 - [Villager Pedestal](#villager-pedestal)
 - [Villager Brazier](#villager-brazier)
+- [Villager Table](#villager-table)
 
 # All Materials Blocks List :
 
@@ -21,7 +22,6 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 This is a 2 height decorative block 
 
 ### Some Screenshot :
-- The block in game : 
  
 ![01](https://github.com/user-attachments/assets/26d6a4ad-7c07-4685-88bf-43e9af8e5781)
 
@@ -37,7 +37,6 @@ This a simple block wich can handle 1 item in it and display it on the top of th
 Just right click with an item to put it in the pedestal, right click with an empty hand to remove it!
 
 ### Some Screenshot : 
-- The block in game : 
 
 ![01](https://github.com/user-attachments/assets/3b675349-291c-4dea-b80d-058b7122c7a9)
 
@@ -68,3 +67,31 @@ You can unlit it with a shovel by right clicking on the top of the block
 - unlit :
 
 ![02](https://github.com/user-attachments/assets/7be30ea7-e4e0-466c-87b6-b43e6250f966)
+
+--------------------------------------------------
+
+<h2 id=villager-table>Villager Table</h2>
+
+### Description : 
+
+This a simple block which can adapt its form to the neighbor table and can be covered with a carpet
+
+### How to use :
+
+Place a table next to another to see the adaptation form.
+
+Right click with a carpet to set a new model and texture to the table.
+
+Right click with a shear to remove it.
+
+### Some Screenshot : 
+
+![01](https://github.com/user-attachments/assets/76d73973-c67b-4aba-a8a1-82581775e59e)
+
+![02](https://github.com/user-attachments/assets/3d6b130f-323a-40fe-9828-53e5bfa3f1de)
+
+- Carpeted table : 
+
+![03](https://github.com/user-attachments/assets/826ed0f2-82fe-4d44-a0ab-c82c4c94726e)
+
+![04](https://github.com/user-attachments/assets/9e999f0a-4a8d-4f8d-af7f-395bc6d1fa17)
