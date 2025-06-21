@@ -1,4 +1,4 @@
-# !!!!! OUTDATED, WILL BE REWORKED IN FUTURE !!!!!
+# !!!!! OUTDATED, REWORK WIP, SOME PAGES ARE NOT TRUE!!!!!
 # Welcome to the Premier Pain Mod wiki!
 ![imagePresHD](https://github.com/user-attachments/assets/6e1a3926-7b13-4ac2-882d-80165844c979)
 ## What's this mod ? (Short summary)
