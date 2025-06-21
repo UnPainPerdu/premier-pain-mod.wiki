@@ -1,32 +1,11 @@
-## All blocks of this section can be craft in the [villager workshop](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-workshop) using one of these blocks : 
-- All kind of vanilla wood planks (1.21 and pale oak with temporary craft (stick))
-- Mountain currant planks
-- Cobblestone
-- Mossy cobblestone
-- Andesite 
-- Diorite 
-- Granite 
-- Prismarine 
-- Blockstone
-- PurPur
-- Cobbled deepslate
-- Tuff
-- Packed mud
-- Sandstone and red sandstone
-- Block of quartz
-- Nether bricks
-- Basalt
-- End stone
-- Block of coal
-- Block of iron
-- Block of Gold
-- Block of redstone
-- Block of emerald
-- Block of diamond
-- Block of copper
-- Block of lapis lazuli
-- Block of netherite
-- Obsidian
-- Block of amethyst
-- Dripstone block
-- Bedrock (yes, very usefull entrie)
+# What are these :
+
+These blocks came with a lot of material variant such as émerald or wood type.
+
+# Where to craft them :
+
+All blocks of this section can be craft in the [villager workshop](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-workshop)
+
+# All Materials Blocks content table :
+
+# All Materials Blocks List :
