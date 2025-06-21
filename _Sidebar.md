@@ -29,6 +29,8 @@
      - [Stew](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Stew)
      - [Fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit)
   - [Beer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer)
+- Crafting type
+  - [Villager Workshoping](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager Workshoping)
 - World generation
   - [Overworld biomes](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes)
   - [Structures](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Structures)
