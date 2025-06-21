@@ -29,6 +29,7 @@
   - [Beer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer)
 - Crafting type
   - [Villager Workshoping](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-Workshoping)
+  - [Villager Brewing](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-Brewing)
 - World generation
   - [Overworld biomes](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes)
   - [Structures](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Structures)
