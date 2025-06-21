@@ -21,5 +21,6 @@ This is a 2 height decorative block
 ## Some Screenshot :
 - The block in game : 
  
-![01](https://github.com/user-attachments/assets/00d33aa1-a4cd-4ded-bc18-068cddb06922)
+![01](https://github.com/user-attachments/assets/26d6a4ad-7c07-4685-88bf-43e9af8e5781)
+
 
