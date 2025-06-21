@@ -1,6 +1,6 @@
 ## Description : 
 
-This is the carfting type to craft all [All materials blocks](https://github.com/UnPainPerdu/premier-pain-mod/wiki/All-materials-blocks)
+This is the carfting type to craft all [All materials blocks](./All-materials-blocks)
 
 The crafting block is a 2 width blocks
 
