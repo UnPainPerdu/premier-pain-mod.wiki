@@ -12,6 +12,7 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 - [Villager Pedestal](#villager-pedestal)
 - [Villager Brazier](#villager-brazier)
 - [Villager Table](#villager-table)
+- [Villager Chair](#villager-chair)
 
 # All Materials Blocks List :
 
@@ -95,3 +96,24 @@ Right click with a shear to remove it.
 ![03](https://github.com/user-attachments/assets/826ed0f2-82fe-4d44-a0ab-c82c4c94726e)
 
 ![04](https://github.com/user-attachments/assets/9e999f0a-4a8d-4f8d-af7f-395bc6d1fa17)
+
+
+--------------------------------------------------
+
+<h2 id=villager-chair>Villager Chair</h2>
+
+### Description : 
+
+This is a simple block which allow player to sit on it
+
+### How to use :
+
+Just right click to sit !
+
+### Some Screenshot : 
+
+![01](https://github.com/user-attachments/assets/aa825cad-a99b-4214-8ed3-dc714a4d4958)
+- Player sitting : 
+
+![02](https://github.com/user-attachments/assets/27a6d36e-6b80-424c-97ca-11203ceab169)
+
