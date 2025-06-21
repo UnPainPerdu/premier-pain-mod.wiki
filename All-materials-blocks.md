@@ -16,6 +16,8 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 - [Villager Throne Chair](#villager-throne-chair)
 - [Villager Shelf](#villager-shelf)
 - [Villager Drawer](#villager-drawer)
+- [Villager Bench](#villager-bench)
+- [Villager Couch](#villager-couch)
 
 # All Materials Blocks List :
 
@@ -187,3 +189,54 @@ Just right click on it to open the menu of the part of the block
 ### Some Screenshot : 
 
 ![01](https://github.com/user-attachments/assets/c2bca30c-2e24-4ef8-846d-44f4077c08fe)
+
+--------------------------------------------------
+
+<h2 id=villager-bench>Villager Bench</h2>
+
+## Description : 
+
+This is a block wich is sitable and change its shape if other same block is place next to him with same direction
+
+## How to use :
+
+Just right click on it to sit.
+
+
+## Some Screenshot : 
+
+![01](https://github.com/user-attachments/assets/f302a2b4-0604-4f84-94a1-5a99e6cdf3a6)
+
+![02](https://github.com/user-attachments/assets/dbb2cfa2-5122-49fe-ad89-61c0dab572cd)
+
+![03](https://github.com/user-attachments/assets/cbeff6ce-fce3-4a6a-bf56-8a4a7223aee7)
+- Player sitting :
+
+![04](https://github.com/user-attachments/assets/33789872-59f1-4583-9f5f-819b2ab651d7)
+
+
+--------------------------------------------------
+
+<h2 id=villager-couch>Villager Couch</h2>
+
+### Description : 
+
+This is a block wich is sitable and change its shape if other same block is place next to him with same direction.
+
+It can be tinted.
+
+### How to use :
+
+Just right click on it to sit.
+Right click with a dye to change the carpet color
+
+## Some Screenshot : 
+
+![01](https://github.com/user-attachments/assets/e6917e20-1664-4fcc-9f87-caaa654a500d)
+
+![02](https://github.com/user-attachments/assets/483dc9e2-d7a1-4809-a0ab-c198c0c11dae)
+
+![03](https://github.com/user-attachments/assets/53d1a7f2-39b8-4e75-8ff9-83440e622cc3)
+- Player sitting : 
+
+![04](https://github.com/user-attachments/assets/b0cdd90f-ef2b-4514-bed9-fdbb15f168e1)
