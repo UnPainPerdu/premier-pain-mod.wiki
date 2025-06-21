@@ -4,7 +4,7 @@ These blocks come with a lot of material variant such as emerald or wood type.
 
 # Where to craft them :
 
-All blocks of this section can be craft in the [villager workshop](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-workshop)
+All blocks of this section can be craft in the villager workshop (See [villager workshoping](Villager-Workshoping))
 
 # All Materials Blocks content table :
 
