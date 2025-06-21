@@ -13,6 +13,7 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 - [Villager Brazier](#villager-brazier)
 - [Villager Table](#villager-table)
 - [Villager Chair](#villager-chair)
+- [Villager Throne Chair](#villager-throne-chair)
 
 # All Materials Blocks List :
 
@@ -91,7 +92,7 @@ Right click with a shear to remove it.
 
 ![02](https://github.com/user-attachments/assets/3d6b130f-323a-40fe-9828-53e5bfa3f1de)
 
-- Carpeted table : 
+- Carpeted : 
 
 ![03](https://github.com/user-attachments/assets/826ed0f2-82fe-4d44-a0ab-c82c4c94726e)
 
@@ -117,3 +118,29 @@ Just right click to sit !
 
 ![02](https://github.com/user-attachments/assets/27a6d36e-6b80-424c-97ca-11203ceab169)
 
+
+--------------------------------------------------
+
+<h2 id=villager-throne-chair>Villager Throne Chair</h2>
+
+### Description : 
+
+This is a 2 height block which allow player to sit on it and allow player to put a carpet on it
+
+### How to use :
+
+Just right click to sit !
+
+Right click with a carpet to set a new model and texture to the throne chair.
+
+Right click with a shear to remove it.
+
+### Some Screenshot : 
+
+![01](https://github.com/user-attachments/assets/3197c87d-46fe-4d8a-95e0-4d5da866171f)
+- Carpeted :
+
+![02](https://github.com/user-attachments/assets/8c22ee52-0b7c-4cab-820d-e5d508cf47de)
+ - Player sitting :
+
+![03](https://github.com/user-attachments/assets/d15a4cbb-197b-4357-b0ee-ee62d667650c)
