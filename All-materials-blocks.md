@@ -19,6 +19,7 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 - [Villager Bench](#villager-bench)
 - [Villager Couch](#villager-couch)
 - [Villager Brewing Station](#villager-brewing-station)
+- [Villager Musical Fridge](#villager-musical-fridge)
 
 # All Materials Blocks List :
 
@@ -261,3 +262,25 @@ Just right click on it to open the menu of the block
 - With Pain Dieux in it :
 
 ![02](https://github.com/user-attachments/assets/717dc7ff-b9af-46b1-80c3-3d6b862959c4)
+
+--------------------------------------------------
+
+<h2 id=villager-musical-fridge>Villager Musical Fridge</h2>
+
+### Description : 
+
+This is a 2 height block wich has an inventory of 37 slots.
+36 slots accept anything but the 37th slot accept only disc (see use)!
+Items in the fridge are display in the block!
+
+### How to use :
+
+Just right click on it to open the menu of the block
+
+If there's a disc in the disc slot, it will played if you open the fridge ! (has 5 minutes cd)
+
+## Some Screenshot : 
+
+![01](https://github.com/user-attachments/assets/279e7a3c-1603-48dc-9125-8dc2c62e391d)
+
+![02](https://github.com/user-attachments/assets/b02956ae-abd7-4c77-b181-aef07ff45573)
