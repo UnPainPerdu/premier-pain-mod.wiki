@@ -15,6 +15,7 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 - [Villager Chair](#villager-chair)
 - [Villager Throne Chair](#villager-throne-chair)
 - [Villager Shelf](#villager-shelf)
+- [Villager Drawer](#villager-drawer)
 
 # All Materials Blocks List :
 
@@ -170,3 +171,19 @@ Just right click on it to open the menu of the part of the block
 - wall form :
 
 ![02](https://github.com/user-attachments/assets/c27af3ac-cd1c-4d41-bf43-18c67e8541bf)
+
+--------------------------------------------------
+
+<h2 id=villager-drawer>Villager Drawer</h2>
+
+### Description : 
+
+This is 2 width block wich has an inventory of 27 slots in each part of the block (right and left).
+
+### How to use :
+
+Just right click on it to open the menu of the part of the block
+
+### Some Screenshot : 
+
+![01](https://github.com/user-attachments/assets/c2bca30c-2e24-4ef8-846d-44f4077c08fe)
