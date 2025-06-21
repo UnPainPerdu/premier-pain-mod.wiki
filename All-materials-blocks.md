@@ -1,6 +1,6 @@
 # What are these :
 
-These blocks came with a lot of material variant such as émerald or wood type.
+These blocks come with a lot of material variant such as émerald or wood type.
 
 # Where to craft them :
 
@@ -8,4 +8,8 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 
 # All Materials Blocks content table :
 
+- [Villager Statue](#villager-statue)
+
 # All Materials Blocks List :
+
+<h2 id=villager-statue>Villager Statue</h2>
