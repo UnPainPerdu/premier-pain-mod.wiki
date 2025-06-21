@@ -20,6 +20,7 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 - [Villager Couch](#villager-couch)
 - [Villager Brewing Station](#villager-brewing-station)
 - [Villager Musical Fridge](#villager-musical-fridge)
+- [Villager Chiseled Head](#villager-chiseled-head)
 
 # All Materials Blocks List :
 
@@ -279,8 +280,30 @@ Just right click on it to open the menu of the block
 
 If there's a disc in the disc slot, it will played if you open the fridge ! (has 5 minutes cd)
 
-## Some Screenshot : 
+### Some Screenshot : 
 
 ![01](https://github.com/user-attachments/assets/279e7a3c-1603-48dc-9125-8dc2c62e391d)
 
 ![02](https://github.com/user-attachments/assets/b02956ae-abd7-4c77-b181-aef07ff45573)
+
+--------------------------------------------------
+
+<h2 id=villager-chiseled-head>Villager Chiseled Head</h2>
+
+### Description : 
+
+This is a simple light block
+
+### How to use :
+
+Just right click on it to lit and unlit it
+
+### Some Screenshot : 
+- Lit :
+
+![01](https://github.com/user-attachments/assets/2a456f6e-3821-469c-9740-0ed5db3a7ada)
+
+- Unlit :
+
+![02](https://github.com/user-attachments/assets/f00b6a16-f620-4133-9e9a-df2b2305124c)
+
