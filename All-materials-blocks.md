@@ -1,4 +1,4 @@
-# What are these : {#top}
+# What are these :
 
 These blocks come with a lot of material variant such as emerald or wood type.
 
