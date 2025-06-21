@@ -14,6 +14,7 @@ All blocks of this section can be craft in the [villager workshop](https://githu
 - [Villager Table](#villager-table)
 - [Villager Chair](#villager-chair)
 - [Villager Throne Chair](#villager-throne-chair)
+- [Villager Shelf](#villager-shelf)
 
 # All Materials Blocks List :
 
@@ -144,3 +145,28 @@ Right click with a shear to remove it.
  - Player sitting :
 
 ![03](https://github.com/user-attachments/assets/d15a4cbb-197b-4357-b0ee-ee62d667650c)
+
+--------------------------------------------------
+
+<h2 id=villager-shelf>Villager Shelf</h2>
+
+### Description : 
+
+This is 2 width block wich has a small inventory of 6 slots in each part of the block (right and left) but display his content
+
+It can adapt its shape if other shelf are put on top or below of it
+
+it exists too in a wall form
+
+### How to use :
+
+Just right click on it to open the menu of the part of the block
+
+### Some Screenshot :
+- 3 shelf with item in it :
+
+![01](https://github.com/user-attachments/assets/87886d11-e839-4839-9b40-887244525657)
+
+- wall form :
+
+![02](https://github.com/user-attachments/assets/c27af3ac-cd1c-4d41-bf43-18c67e8541bf)
