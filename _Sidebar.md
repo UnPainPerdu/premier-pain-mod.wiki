@@ -2,8 +2,6 @@
 - [Home](https://github.com/UnPainPerdu/premier-pain-mod/wiki)
 - Blocks 
   - [All materials blocks](https://github.com/UnPainPerdu/premier-pain-mod/wiki/All-materials-blocks)
-  - Functional blocks
-    - [Villager workshop](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-workshop)
   - Decorative blocks
   - Vegetation
      - Flowers
