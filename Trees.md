@@ -31,7 +31,7 @@ All blocks work like their vanilla cousins.
 
 ## Description : 
 
-A little tree growing in [Great Old Field](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes#great-field) biome 
+A tall tree growing in [Jungle Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes#jungle-ruins) biome 
 
 The leaves one can grow [Mountain currant](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) on it. Right click to harvest it!
 
