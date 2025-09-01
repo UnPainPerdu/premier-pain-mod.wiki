@@ -5,7 +5,7 @@ This is a sufarce biome with sand, dry vegetation and ruins.
 
 ### Description : 
 
-Inspired by Aztec Temple, it has loot but be carefull of desert zombies
+Inspired by Aztec Temple, it has loot but be carefull of desert zombies.
 
 #### Some Screenshots : 
 
@@ -17,31 +17,31 @@ Inspired by Aztec Temple, it has loot but be carefull of desert zombies
 
 ## Custom Tree :
 
-- None, it's a sand desert
+- None, it's a sand desert.
 
 ## Custom miscellaneous vegetation :
 
-- <h3 id=civilizations-flower>Civilizations Flower<h3>
+- <h3 id=dry-bush>Dry Bush<h3>
 
-This flower can grow on top of its self, it growns like a sugar can but doesn't like sand and doesn't need water.
+A bush which just want some water.
+
+#### Use : 
+
+It slows entities which go inside.
+
+![dead_tall_bush](https://github.com/user-attachments/assets/38405855-7c12-4310-ac95-1b69121403af)
+
+- <h3 id=dead-ruins-flower>Dead Ruins Flower<h3>
+
+It's just a decorative dead flower
 
 #### Use : 
 
-It can be craft into [orange dye](https://minecraft.wiki/w/Orange_Dye)
+Decorative I guess.
 
-This is the main ingredient of all [Beers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer)!
+![dead_ruins_flower](https://github.com/user-attachments/assets/d3f17630-6407-4404-b733-d2b118b6b6dd)
 
-![civilizations_flower](https://github.com/user-attachments/assets/4ef75004-6f4a-4c65-a781-ec7555f264ca)
-
-- <h3 id=ruins-flower>Ruins Flower<h3>
-
-It's just a decorative flower
-
-
-#### Use : 
-It can be craft into [brown dye](https://minecraft.wiki/w/Brown_Dye)
-
-![ruins_flower](https://github.com/user-attachments/assets/ae63b5e9-993f-438c-b3ad-6e92afa5a9f6)
+-------------------------------
 
 ## Screenshots of the biome :
 
