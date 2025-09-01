@@ -6,7 +6,7 @@ These are some fresh fruits wich give foods!
 
 - Jellyhat crafted from [Jellyshroom](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-Great-Field#jellyshroom)
 
-![jellyhat](https://github.com/user-attachments/assets/3695b036-b626-4801-9f58-d59e034140b5)
+![jellyhat](https://github.com/user-attachments/assets/87a7b024-f5e0-46e5-9bc5-f40f92acfca8)
 
 - Cactus Fruit crafted from [Cactus Flower](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-Desert-Premier-Pain-Ruins#flowered-cactus)
 
