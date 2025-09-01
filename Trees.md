@@ -11,7 +11,7 @@
 
 A little tree growing in [Great Old Field](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes#great-field) biome 
 
-The leaves one can grow [Mountain currant](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) on it. Right click to harvest it!
+The leaves can grow [Mountain currant](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) on it. Right click to harvest it!
 
 ## Use : 
 All blocks work like their vanilla cousins.
@@ -33,7 +33,7 @@ All blocks work like their vanilla cousins.
 
 A tall tree growing in [Jungle Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes#jungle-ruins) biome 
 
-The leaves one can grow [Mountain currant](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) on it. Right click to harvest it!
+The leaves can drop [moriche palm fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit)!
 
 ## Use : 
 All blocks work like their vanilla cousins.
@@ -52,9 +52,9 @@ All blocks work like their vanilla cousins.
 
 ## Description : 
 
-A little tree growing in [Great Old Field](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes#great-field) biome 
+A medium tree growing in [Jungle Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes#jungle-ruins) biome 
 
-The leaves one can grow [Mountain currant](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) on it. Right click to harvest it!
+The leaves can grow [achiote fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) on it. Right click to harvest it!
 
 ## Use : 
 All blocks work like their vanilla cousins.
@@ -73,9 +73,7 @@ All blocks work like their vanilla cousins.
 
 ## Description : 
 
-A little tree growing in [Great Old Field](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes#great-field) biome 
-
-The leaves one can grow [Mountain currant](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) on it. Right click to harvest it!
+A big tree growing in [Swamp Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes#swamp-ruins) biome 
 
 ## Use : 
 All blocks work like their vanilla cousins.
