@@ -62,7 +62,7 @@ you can find in it [curiosity flowers](https://github.com/UnPainPerdu/premier-pa
 ### Description : 
 This is a sufarce biome with [old wild wheat](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-wild-wheat) and sometimes old paths that might still have some stuff to find.
 
-Some [mountain currant tree](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Mountain-currant-tree) grow in this region too.
+Some [mountain currant tree](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Trees#mountain-currant) grow in this region too.
 
 ### Structure : 
 - [Old Great Field structure](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-great-field-structure)
