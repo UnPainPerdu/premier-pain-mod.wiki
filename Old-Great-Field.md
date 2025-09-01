@@ -27,10 +27,6 @@ All blocks work like their vanilla cousins.
 
 #### Some Screenshot :
 
-![sappling](https://github.com/user-attachments/assets/ab5fdc5f-ddf7-4491-a223-7ab6edfa9520)
-
-![tree](https://github.com/user-attachments/assets/19ad481a-55a3-4d49-8d3c-1ac35fc09b39)
-
 ## Custom miscellaneous vegetation :
 
 - <h3 id=curiosyty-flower>Curiosity Flower<h3>
@@ -60,6 +56,7 @@ You can replant it with the flower to grow another sky spears or use it to craft
 
 ## Screenshots of the biome :
 
-![01](https://github.com/user-attachments/assets/b3442488-456d-426a-9c40-b3ba2bc09afd)
+![01](https://github.com/user-attachments/assets/4eeda782-8aef-45b5-b813-0aa626500a20)
 
-![02](https://github.com/user-attachments/assets/f8fbcf50-0bda-467c-99e7-b2c3d9e328b0)
+![02](https://github.com/user-attachments/assets/4601a742-36e4-4c4d-a31c-777cfde0f8e6)
+
