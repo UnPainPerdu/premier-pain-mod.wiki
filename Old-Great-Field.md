@@ -49,7 +49,7 @@ Easy way to get bread with its drop
 
 - <h3 id=jellyshroom>Jellyshroom<h3>
 
-It's a crop like block which does not need farm land
+It's a crop like block which does not need farm land and can be found in old great path ruins
 
 #### Use : 
 You can replant it to grow more jellyshrooms.
