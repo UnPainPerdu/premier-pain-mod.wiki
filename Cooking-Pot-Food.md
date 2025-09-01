@@ -29,3 +29,18 @@ Breading :
 
 ![fries_cone](https://github.com/user-attachments/assets/94f196d1-f712-4c0c-a4e2-98ddbe43dc6e)
 
+- Breaded Chicken Wing
+
+![breaded_chicken_wing](https://github.com/user-attachments/assets/27c48122-89dc-4157-8c2c-6fef9bb0788e)
+
+- Breaded_fish
+
+![breaded_fish](https://github.com/user-attachments/assets/79aadb8a-2976-477b-ac4b-a2270bba5b02)
+
+- Schnitzel
+
+![schnitzel](https://github.com/user-attachments/assets/30e565c4-b109-4cc6-8174-133a24ba07e7)
+
+- Hard Boiled Egg
+
+![hard_boiled_egg](https://github.com/user-attachments/assets/77162e6a-acb7-4397-965b-8be2a4f4165f)
