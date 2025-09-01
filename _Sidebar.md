@@ -3,7 +3,7 @@
 - Blocks 
   - [All materials blocks](https://github.com/UnPainPerdu/premier-pain-mod/wiki/All-materials-blocks)
   - Vegetation
-     - [Trees](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Tree)
+     - [Trees](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Trees)
      - [Flowers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Flowers)
        - [Civilizations flower](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Civilizations-flower)
        - [Ruins flower](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Ruins-flower)
