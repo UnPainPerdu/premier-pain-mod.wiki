@@ -10,6 +10,8 @@ Breading :
 
 ![breading](https://github.com/user-attachments/assets/05959011-0ce1-4028-9f13-59549ac44c3d)
 
+Pleaze use Just Enough Items for exaft amount of fluid needed
+
 ## The food and their craft :
 
 - Alternative recipe for backed potatoe
