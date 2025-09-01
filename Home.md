@@ -15,5 +15,6 @@ They build so much everywhere that Premier Pain cultural heritage can be found e
 
 ## Note :
 
+- I highly recommand to use JEI for getting recipes
 - I'm not an expert in english so error may occur
 - If a link get you back here, this means the page is not finished yet
