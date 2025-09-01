@@ -3,10 +3,14 @@
 There are 9 beer types wich each has their own effect!
 
 Bottle give 20 secondes,
+
 Mug give 35 secondes,
+
 Glass give 45 secondes.
 
 Some beers has time multiplcator but time is always like that : glass > mug > bottle.
+
+Also check (Villager Brewing)[https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-Brewing] for more general informations
 
 ### Pain Dieux
 Give hast
