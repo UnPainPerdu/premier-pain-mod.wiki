@@ -2,7 +2,7 @@
 
 This is the carfting type to craft food from one fluid and one item.
 
-It can cook to three items in the same time.
+It can cook up to three items in the same time.
 
 To lit it, just put a vanilla heat source under like lit firecamp.
 
