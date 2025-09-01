@@ -1,0 +1,65 @@
+## Description : 
+This is a sufarce biome covered with old wild wheat and sometimes old paths that might still have some stuff to find.
+
+## Structure : 
+
+### Description : 
+
+This is an really old village, most of the buildings are gone but you can still find some ruins.
+
+#### Some Screenshots : 
+
+![01](https://github.com/user-attachments/assets/194a98ad-2a05-428f-ac14-09924cf649d8)
+
+![02](https://github.com/user-attachments/assets/51b9b021-189e-4e6a-919f-bfce1c8a8b5c)
+
+## Custom Tree :
+
+- <h3 id=mountain-currant>Mountain Currant<h3>
+
+#### Description : 
+
+This is a custom wood types which come with all the wood variant of blocks!
+
+#### Use : 
+
+All blocks work like their vanilla cousins.
+
+#### Some Screenshot :
+
+![sappling](https://github.com/user-attachments/assets/ab5fdc5f-ddf7-4491-a223-7ab6edfa9520)
+
+![tree](https://github.com/user-attachments/assets/19ad481a-55a3-4d49-8d3c-1ac35fc09b39)
+
+## Custom miscellaneous vegetation :
+
+- <h3 id=curiosyty-flower>Curiosity Flower<h3>
+
+This flower generate itself around after some time (Don't worry, it has a spread limit)
+
+#### Use : 
+
+It can be craft into [magenta dye](https://minecraft.wiki/w/Magenta_Dye)
+
+![curiosity_flower](https://github.com/user-attachments/assets/a10d8738-b239-407d-93a0-a09fb0bfaa35)
+
+- <h3 id=sky-spears>Sky Spears<h3>
+
+It's a tall bush which can grow on his top a flower
+
+#### Use : 
+You can replant it with the flower to grow another sky spears or use it to craft a [sky spears fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) and it slows entities who go inside.
+
+![base](https://github.com/user-attachments/assets/fa214b50-13a9-43c7-b6dc-afd70c964a4e)
+
+![flowered](https://github.com/user-attachments/assets/9283efe3-a8e1-45c2-bd3b-140a55d2a905)
+
+![flower](https://github.com/user-attachments/assets/4a69cf6a-ed72-4884-8634-2e07a9a66794)
+
+-------------------------------
+
+## Screenshots of the biome :
+
+![01](https://github.com/user-attachments/assets/b3442488-456d-426a-9c40-b3ba2bc09afd)
+
+![02](https://github.com/user-attachments/assets/f8fbcf50-0bda-467c-99e7-b2c3d9e328b0)
