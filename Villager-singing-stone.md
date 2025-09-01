@@ -4,9 +4,9 @@ These items are old villager song which may still have some power of the old tim
 
 ## How to use it : 
 
-Right click on it will play a music and has 10% chance to active the corresponding event.
+Right click on it will play a music and has 35% chance to active the corresponding event.
 
-With the effect "Hero of villagers" (rename of the vanilla hero of the villager), it rize to 90%.
+With the effect "Hero of villagers" (rename of the vanilla hero of the villager), it rize to 95%.
 
 ## All the stone : 
 
