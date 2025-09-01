@@ -6,6 +6,8 @@ Bottle give 20 secondes,
 Mug give 35 secondes,
 Glass give 45 secondes.
 
+Some beers has time multiplcator but time is always like that : glass > mug > bottle.
+
 ### Pain Dieux
 Give hast
 
