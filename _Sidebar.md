@@ -33,4 +33,9 @@
   - [Villager Brewing](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-Brewing)
 - World generation
   - [Overworld biomes](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes)
+     - [Forest Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-Ruins)
+     - [Sand Desert Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-Desert-Premier-Pain-Ruins)
+     - [Swamp Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Swamp-Premier-Pain-Ruins)
+     - [Old Great Field](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-Great-Field)
+     - [Jungle Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Jungle-Premier-Pain-Ruins)
   - [Structures](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Structures)
