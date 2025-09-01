@@ -21,6 +21,7 @@ All blocks of this section can be craft in the villager workshop (See [villager 
 - [Villager Brewing Station](#villager-brewing-station)
 - [Villager Musical Fridge](#villager-musical-fridge)
 - [Villager Chiseled Head](#villager-chiseled-head)
+- [Villager Dry Toilet](#villager-dry-toilet)
 
 # All Materials Blocks List :
 
@@ -309,3 +310,24 @@ Just right click on it to lit and unlit it
 
 ![02](https://github.com/user-attachments/assets/f00b6a16-f620-4133-9e9a-df2b2305124c)
 
+--------------------------------------------------
+
+<h2 id=villager-dry-toilet>Villager Dry Toilet</h2>
+
+### Description : 
+
+This is a sit block which aloow you to ... sit !
+
+On this toilet you will fart often and maybe more which will give you speed and jump boost
+
+### How to use :
+
+Just right click to sit on it and you will fart by time
+
+### Some Screenshot : 
+
+![01](https://github.com/user-attachments/assets/d8690355-90fb-4096-b4d2-527f25c48739)
+
+- Player sitting :
+
+![sit](https://github.com/user-attachments/assets/27c56850-69ac-46f3-b3b8-f8af7129964c)
