@@ -8,10 +8,12 @@
   - Food
      - [Stew](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Stew)
      - [Fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit)
+     - [Cooking Pot Food](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Cooking-Pot-Food)
   - [Beer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer)
 - Crafting type
   - [Villager Workshoping](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-Workshoping)
   - [Villager Brewing](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-Brewing)
+  - [Cooking Pot](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Cooking-Pot)
 - Mobs
   - [Mountain Currant Golem](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Mountain-Currant-Golem)
 - Overworld biomes
