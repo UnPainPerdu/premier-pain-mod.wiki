@@ -9,9 +9,9 @@ It adds blocks, beers, food, vegetation, biomes, adventure items and more !
 Check the contents table on the right of the page !
 ## Who are the Premier Pain ?
 
-Premier Pain is a villager philosophy which come from the first villager who craft more than some bread and became an adventurer. He was the first to protect his village and lead the way for better days.
+Premier Pain is a villager philosophy which come from the first villager who craft more than some bread and became an adventurer. He was the first to protect his village and lead the way for better days and many follow him.
 
-Now many born adventurers and villager adventurers follow Premier Pain tenet by construct, explore and protect their world !
+They build so much everywhere that Premier Pain cultural heritage can be found easily now !
 
 ## Note :
 
