@@ -6,7 +6,7 @@
 
 ## Description : 
 
-A little tree growing in [Great Old Field]() biome 
+A little tree growing in [Great Old Field](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Overworld-biomes#great-field) biome 
 
 The leaves one can grow [Mountain currant](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) on it. Right click to harvest it!
 
