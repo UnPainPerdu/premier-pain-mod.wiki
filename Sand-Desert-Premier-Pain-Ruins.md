@@ -41,7 +41,23 @@ Decorative I guess.
 
 ![dead_ruins_flower](https://github.com/user-attachments/assets/d3f17630-6407-4404-b733-d2b118b6b6dd)
 
--------------------------------
+- <h3 id=flowered-cactus>Flowered Cactus<h3>
+
+It's a fancy cactus which grows flowers.
+
+#### Use : 
+
+It can be smelt into [green dye](https://minecraft.wiki/w/Green_Dye).
+
+The flower wich grows on top of the "arms", can be potted and can be crafted into [cactus flower fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit)
+
+![base_flowered_cactus](https://github.com/user-attachments/assets/33faf2b0-e308-4520-967f-1b3314cdbba6)
+
+![full_grow_flowered_cactus](https://github.com/user-attachments/assets/508fc6af-ba80-4d91-bff2-9bef5b12da03)
+
+![cactus_flower](https://github.com/user-attachments/assets/ad4b8db4-fe0f-4427-a38c-11de047bf1bd)
+
+------------------------------
 
 ## Screenshots of the biome :
 
