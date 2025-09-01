@@ -6,7 +6,7 @@ This is a sufarce biome with ruins and trees everywhere.
 ### Description : 
 Inspired by Greek Temple, it has loot but be carefull of zombies
 
-#### Some Screenshot : 
+#### Some Screenshots : 
 
 ![01](https://github.com/user-attachments/assets/d823cd14-9bcc-4530-a6fa-de3606ae6751)
 
@@ -42,7 +42,7 @@ It can be craft into [brown dye](https://minecraft.wiki/w/Brown_Dye)
 
 ![ruins_flower](https://github.com/user-attachments/assets/ae63b5e9-993f-438c-b3ad-6e92afa5a9f6)
 
-## Screen of the biome :
+## Screenshots of the biome :
 
 ![01](https://github.com/user-attachments/assets/99dd4eca-6ad0-4786-b5e3-4a31b5e6d3f0)
 
