@@ -11,30 +11,46 @@ Inspired by [Mons belfry](https://en.wikipedia.org/wiki/Belfry_of_Mons), it has 
 
 ## Custom Tree :
 
+- <h3 id=weeping-willw>Weeping Willow<h3>
+
+#### Description : 
+
+This is a custom wood types which come with all the wood variant of blocks!
+
+#### Use : 
+
+All blocks work like their vanilla cousins.
+
+#### Some Screenshot :
+
+![sappling](https://github.com/user-attachments/assets/ab5fdc5f-ddf7-4491-a223-7ab6edfa9520)
+
+![tree](https://github.com/user-attachments/assets/19ad481a-55a3-4d49-8d3c-1ac35fc09b39)
 
 ## Custom miscellaneous vegetation :
 
-- <h3 id=civilizations-flower>Civilizations Flower<h3>
+- <h3 id=curiosyty-flower>Curiosity Flower<h3>
 
-This flower can grow on top of its self, it growns like a sugar can but doesn't like sand and doesn't need water.
-
-#### Use : 
-
-It can be craft into [orange dye](https://minecraft.wiki/w/Orange_Dye)
-
-This is the main ingredient of all [Beers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer)!
-
-![civilizations_flower](https://github.com/user-attachments/assets/4ef75004-6f4a-4c65-a781-ec7555f264ca)
-
-- <h3 id=ruins-flower>Ruins Flower<h3>
-
-It's just a decorative flower
-
+This flower generate itself around after some time (Don't worry, it has a spread limit)
 
 #### Use : 
-It can be craft into [brown dye](https://minecraft.wiki/w/Brown_Dye)
 
-![ruins_flower](https://github.com/user-attachments/assets/ae63b5e9-993f-438c-b3ad-6e92afa5a9f6)
+It can be craft into [magenta dye](https://minecraft.wiki/w/Magenta_Dye)
+
+![curiosity_flower](https://github.com/user-attachments/assets/a10d8738-b239-407d-93a0-a09fb0bfaa35)
+
+- <h3 id=sky-spears>Sky Spears<h3>
+
+It's a tall bush which can grow on his top a flower
+
+#### Use : 
+You can replant it with the flower to grow another sky spears or use it to craft a [sky spears fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) and it slows entities who go inside.
+
+![base](https://github.com/user-attachments/assets/fa214b50-13a9-43c7-b6dc-afd70c964a4e)
+
+![flowered](https://github.com/user-attachments/assets/9283efe3-a8e1-45c2-bd3b-140a55d2a905)
+
+![flower](https://github.com/user-attachments/assets/4a69cf6a-ed72-4884-8634-2e07a9a66794)
 
 -------------------------------
 
