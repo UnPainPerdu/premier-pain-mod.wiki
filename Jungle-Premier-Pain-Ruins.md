@@ -18,7 +18,7 @@ Inspired by a Petra Building, it is a an underground vilage !
 
 ## Custom Tree :
 
-- <h3 id=weeping-willow>Weeping Willow<h3>
+- <h3 id=moriche-palm>Moriche Palm<h3>
 
 #### Description : 
 
@@ -30,9 +30,31 @@ All blocks work like their vanilla cousins.
 
 #### Some Screenshot :
 
-![sappling](https://github.com/user-attachments/assets/ab5fdc5f-ddf7-4491-a223-7ab6edfa9520)
+![sappling](https://github.com/user-attachments/assets/f37dfc0a-a5ee-4cc8-8db8-19e23a92d18a)
 
-![tree](https://github.com/user-attachments/assets/19ad481a-55a3-4d49-8d3c-1ac35fc09b39)
+![tree](https://github.com/user-attachments/assets/a9f47888-aef5-40a5-aaf9-6a65b273d0e2)
+
+![woodset](https://github.com/user-attachments/assets/7ecb7dca-275b-4086-a66f-cf93122291a2)
+
+- <h3 id=achiote>Achiote<h3>
+
+#### Description : 
+
+This is a custom wood types which come with all the wood variant of blocks!
+
+#### Use : 
+
+The leaves can grow [Achiote fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) on it. Right click to harvest it!
+
+All blocks work like their vanilla cousins.
+
+#### Some Screenshot :
+
+![sappling](https://github.com/user-attachments/assets/e2e371fc-f694-4957-be04-c592c56b8bad)
+
+![tree](https://github.com/user-attachments/assets/32391e40-fef6-4e50-b6af-a55c41926943)
+
+![woodset](https://github.com/user-attachments/assets/598cd3a5-0b5a-433d-9b7e-6d8e9c9180f5)
 
 ## Custom miscellaneous vegetation :
 
