@@ -4,6 +4,8 @@ This is the carfting type to craft all [All materials blocks](./All-materials-bl
 
 The crafting block is a 2 width blocks
 
+It works like the stone cutter
+
 ## Craft of the block: 
 
 ![craft](https://github.com/user-attachments/assets/86ade641-156a-451a-8896-4a35df728b4e)
