@@ -12,32 +12,29 @@ Some beers has time multiplcator but time is always like that : glass > mug > bo
 
 Also check [Villager Brewing](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-Brewing) for more general informations
 
-### Pain Dieux
+- ### Pain Dieux
 Give hast
 
 ![image](https://github.com/user-attachments/assets/b2506de6-ba40-4d7c-b82d-ba12f3679350)
 
-### La Chateau
+- ### La Chateau
 
 Give Instant heal
 
 ![image](https://github.com/user-attachments/assets/4e446d49-40e9-4184-b143-68cfdf8af884)
 
-### DeBier
+- ### DeBier
 
-### Envahisseur Rouge
+- ### Envahisseur Rouge
 
-### RaspBuisson
+- ### RaspBuisson
 
-### La Blanche Citadine
+- ### La Blanche Citadine
 
-### Crane noir
+- ### Crane noir
 
-### Tak
+- ### Tak
 
-### DisEnder
-
-## Craft: 
-
+- ### DisEnder
 
 ## Some Screenshot :
