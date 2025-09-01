@@ -23,34 +23,40 @@ This is a custom wood types which come with all the wood variant of blocks!
 
 #### Use : 
 
+The leaves can grow [Mountain currant](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) on it. Right click to harvest it!
+
 All blocks work like their vanilla cousins.
 
 #### Some Screenshot :
+
+![sapling](https://github.com/user-attachments/assets/96fc3cc2-a8cd-4696-b597-ade1ce0afc43)
+
+![tree](https://github.com/user-attachments/assets/41bed90f-2311-4077-b5e8-c3c1b24e35ae)
+
+![woodset](https://github.com/user-attachments/assets/bc603160-1441-4d8b-9bc4-aba0f2bbbc89)
 
 ## Custom miscellaneous vegetation :
 
 - <h3 id=curiosyty-flower>Curiosity Flower<h3>
 
-This flower generate itself around after some time (Don't worry, it has a spread limit)
+This is a tall grass which drop two [wheat](https://minecraft.wiki/w/Wheat) !
 
 #### Use : 
 
-It can be craft into [magenta dye](https://minecraft.wiki/w/Magenta_Dye)
+Easy way to get bread with its drop
 
-![curiosity_flower](https://github.com/user-attachments/assets/a10d8738-b239-407d-93a0-a09fb0bfaa35)
+![old_wild_wheat](https://github.com/user-attachments/assets/a5c56dfc-50af-4ba6-9420-e259532eae78)
 
-- <h3 id=sky-spears>Sky Spears<h3>
+- <h3 id=jellyshroom>Jellyshroom<h3>
 
-It's a tall bush which can grow on his top a flower
+It's a crop like block which does not need farm land
 
 #### Use : 
-You can replant it with the flower to grow another sky spears or use it to craft a [sky spears fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) and it slows entities who go inside.
+You can replant it to grow more jellyshrooms.
 
-![base](https://github.com/user-attachments/assets/fa214b50-13a9-43c7-b6dc-afd70c964a4e)
+You can craft it in (Jellyhat)[https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit].
 
-![flowered](https://github.com/user-attachments/assets/9283efe3-a8e1-45c2-bd3b-140a55d2a905)
-
-![flower](https://github.com/user-attachments/assets/4a69cf6a-ed72-4884-8634-2e07a9a66794)
+![jellyshroom](https://github.com/user-attachments/assets/74fbd5f2-9657-465a-a93b-8d62aa3e06f1)
 
 -------------------------------
 
