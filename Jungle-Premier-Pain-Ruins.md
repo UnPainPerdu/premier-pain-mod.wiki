@@ -36,28 +36,15 @@ All blocks work like their vanilla cousins.
 
 ## Custom miscellaneous vegetation :
 
-- <h3 id=curiosyty-flower>Curiosity Flower<h3>
+- <h3 id=falling-helicon>Falling Helicon<h3>
 
-This flower generate itself around after some time (Don't worry, it has a spread limit)
-
-#### Use : 
-
-It can be craft into [magenta dye](https://minecraft.wiki/w/Magenta_Dye)
-
-![curiosity_flower](https://github.com/user-attachments/assets/a10d8738-b239-407d-93a0-a09fb0bfaa35)
-
-- <h3 id=sky-spears>Sky Spears<h3>
-
-It's a tall bush which can grow on his top a flower
+It's a tall flower
 
 #### Use : 
-You can replant it with the flower to grow another sky spears or use it to craft a [sky spears fruit](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Fruit) and it slows entities who go inside.
 
-![base](https://github.com/user-attachments/assets/fa214b50-13a9-43c7-b6dc-afd70c964a4e)
+It can be craft into two [red dye](https://minecraft.wiki/w/Red_Dye)
 
-![flowered](https://github.com/user-attachments/assets/9283efe3-a8e1-45c2-bd3b-140a55d2a905)
-
-![flower](https://github.com/user-attachments/assets/4a69cf6a-ed72-4884-8634-2e07a9a66794)
+![falling_helicon](https://github.com/user-attachments/assets/e1114dd1-2d66-4648-893e-142e7ab8b9c9)
 
 -------------------------------
 
