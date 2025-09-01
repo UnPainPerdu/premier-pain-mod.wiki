@@ -11,7 +11,7 @@ It works like the stone cutter
 ![craft](https://github.com/user-attachments/assets/86ade641-156a-451a-8896-4a35df728b4e)
 
 ## Some Screenshot : 
-- Menu :
+- Menu while crafting a bamboo block:
  
 ![menu](https://github.com/user-attachments/assets/19d25aff-fe9a-4aaf-b681-ba50a05c20db)
 
