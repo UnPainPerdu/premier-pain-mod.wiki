@@ -1,0 +1,42 @@
+## Description : 
+This is a sufarce biome with mud ruins and wet vegetations.
+
+## Structure : 
+
+### Description : 
+Inspired by [Mons belfry](https://en.wikipedia.org/wiki/Belfry_of_Mons), it has loot but it's repaired and defended by illagers.
+
+#### Some Screenshots : 
+
+
+## Custom Tree :
+
+
+## Custom miscellaneous vegetation :
+
+- <h3 id=civilizations-flower>Civilizations Flower<h3>
+
+This flower can grow on top of its self, it growns like a sugar can but doesn't like sand and doesn't need water.
+
+#### Use : 
+
+It can be craft into [orange dye](https://minecraft.wiki/w/Orange_Dye)
+
+This is the main ingredient of all [Beers](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer)!
+
+![civilizations_flower](https://github.com/user-attachments/assets/4ef75004-6f4a-4c65-a781-ec7555f264ca)
+
+- <h3 id=ruins-flower>Ruins Flower<h3>
+
+It's just a decorative flower
+
+
+#### Use : 
+It can be craft into [brown dye](https://minecraft.wiki/w/Brown_Dye)
+
+![ruins_flower](https://github.com/user-attachments/assets/ae63b5e9-993f-438c-b3ad-6e92afa5a9f6)
+
+-------------------------------
+
+## Screenshots of the biome :
+
