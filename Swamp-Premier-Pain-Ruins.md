@@ -32,6 +32,8 @@ All blocks work like their vanilla cousins.
 
 ![tree](https://github.com/user-attachments/assets/19ad481a-55a3-4d49-8d3c-1ac35fc09b39)
 
+![woodset](https://github.com/user-attachments/assets/10dd9011-c43f-4bf7-adf2-ea44862899b1)
+
 ## Custom miscellaneous vegetation :
 
 - <h3 id=curiosyty-flower>Curiosity Flower<h3>
