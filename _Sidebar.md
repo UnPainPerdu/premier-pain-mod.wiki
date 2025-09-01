@@ -12,6 +12,8 @@
 - Crafting type
   - [Villager Workshoping](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-Workshoping)
   - [Villager Brewing](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Villager-Brewing)
+- Mobs
+  - [Mountain Currant Golem](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Mountain-Currant-Golem)
 - Overworld biomes
      - [Forest Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-Ruins)
      - [Sand Desert Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-Desert-Premier-Pain-Ruins)
