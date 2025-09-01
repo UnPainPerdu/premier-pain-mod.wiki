@@ -253,7 +253,7 @@ Right click with a dye to change the carpet color
 
 This is a block wich can craft water and items into [Beer](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Beer) !
 
-Check [Villager-Brewing](./Villager-Brewing)
+Check [Villager Brewing](./Villager-Brewing)
 
 ### How to use :
 
