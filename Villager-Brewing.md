@@ -4,6 +4,8 @@ This is the carfting type to craft [beers](https://github.com/UnPainPerdu/premie
 
 You can put bucket of water in top left slot, items for brewing in the 4x3 grid and bucket, bottle or mug in the top right slot to get your result
 
+Beer glasses is crafted by an empty glass with a beer bottle.
+
 ## Craft of the block: 
 
 Check [Villager Workshoping](./Villager-Workshoping) and [villager brewing station](./All-materials-blocks#villager-brewing-station)
