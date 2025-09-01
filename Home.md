@@ -15,12 +15,12 @@ They build so much everywhere that Premier Pain cultural heritage can be found e
 
 -------------------------------
 ## Dependencies (These mods ARE needed) : 
-[![terraBlenderLogo](https://github.com/user-attachments/assets/f288291c-8d47-4fea-9934-9261b4b0d854)](https://modrinth.com/mod/terrablender)
-[![SBL_logo](https://github.com/user-attachments/assets/94dbfc4d-816f-4114-9be2-5b5f0557b55d)](https://modrinth.com/mod/smartbrainlib)
+- [![terraBlenderLogo](https://github.com/user-attachments/assets/f288291c-8d47-4fea-9934-9261b4b0d854)](https://modrinth.com/mod/terrablender)
+- [![SBL_logo](https://github.com/user-attachments/assets/94dbfc4d-816f-4114-9be2-5b5f0557b55d)](https://modrinth.com/mod/smartbrainlib)
 
 ## Integration (These mods ARE NOT needed): 
 
-[![JEILogo](https://github.com/user-attachments/assets/0b4b8215-c91f-4a3c-9758-9093975d4694)](https://modrinth.com/mod/jei)
+- [![JEILogo](https://github.com/user-attachments/assets/0b4b8215-c91f-4a3c-9758-9093975d4694)](https://modrinth.com/mod/jei)
 
 ## Note :
 
