@@ -37,4 +37,4 @@ Give Instant heal
 
 - ### DisEnder
 
-## Some Screenshot :
+## Some Screenshots :
