@@ -3,6 +3,8 @@ This is a sufarce biome with sand, dry vegetation and ruins.
 
 ## Structure : 
 
+- ## Sand Desert Premier Pain Temple
+
 ### Description : 
 
 Inspired by Aztec Temple, it has loot but be carefull of desert zombies.
