@@ -3,6 +3,8 @@ This is a sufarce biome covered with old wild wheat and sometimes old paths that
 
 ## Structure : 
 
+- ## Old Great Path
+
 ### Description : 
 
 This is an really old village, most of the buildings are gone but you can still find some ruins.
