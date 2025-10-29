@@ -16,6 +16,7 @@
   - [Cooking Pot](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Cooking-Pot)
 - Mobs
   - [Mountain Currant Golem](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Mountain-Currant-Golem)
+  - [Wool Golem](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Wool-Golem)
 - Overworld biomes
      - [Forest Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Forest-Premier-Pain-Ruins)
      - [Sand Desert Premier Pain Ruins](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Sand-Desert-Premier-Pain-Ruins)
