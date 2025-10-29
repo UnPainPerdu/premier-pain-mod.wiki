@@ -21,7 +21,7 @@ For other than monster, they need to be not full health to be targeted.
 
 When huging monster will be killed but no drop will be given.
 
-When huging other, they will got slowness 10, regeneration and dammage resistance 5 and regeneration 5 for the duration of hug
+When huging other, they will got slowness 10, dammage resistance 5 and regeneration 5 for the duration of the hug
 
 Hug cooldown is [17.5 - 27.5] secondes
 
