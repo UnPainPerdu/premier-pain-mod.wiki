@@ -31,3 +31,9 @@ It can be spawned by building a totem made of six [wool](https://minecraft.wiki/
 (see screenshots)
 
 ## Screenshots :
+
+![invocation](https://github.com/user-attachments/assets/c0be9087-d80c-4245-9540-615fc6a5233d)
+
+![woolg_golem](https://github.com/user-attachments/assets/afb57189-ae29-4ccb-a574-750953e15bd1)
+
+![woolg_golems](https://github.com/user-attachments/assets/bd3afce4-13a6-462e-abf4-7145f2fac865)
