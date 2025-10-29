@@ -10,7 +10,8 @@ It will randomly walk to a crop and use free bone meal on it !
 
 ## Spawn :
 
-It can be spawned by building a totem made of three [stripped mountain currant log](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-Great-Field#mountain-currant) with a [Carved Pumpkin](https://minecraft.wiki/w/Carved_Pumpkin) on top.
+It can be spawned by building a totem made of tree [stripped mountain currant log](https://github.com/UnPainPerdu/premier-pain-mod/wiki/Old-Great-Field#mountain-currant) with a [Carved Pumpkin](https://minecraft.wiki/w/Carved_Pumpkin) on top.
+(see screenshots)
 
 ## Screenshots :
 
