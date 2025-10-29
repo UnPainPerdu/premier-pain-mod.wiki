@@ -23,7 +23,7 @@ When huging monster will be killed but no drop will be given.
 
 When huging other, they will got slowness 10, dammage resistance 5 and regeneration 5 for the duration of the hug
 
-Hug cooldown is [17.5 - 27.5] secondes
+Hug cooldown is [17.5 , 27.5] secondes
 
 ## Spawn :
 
