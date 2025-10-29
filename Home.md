@@ -22,6 +22,11 @@ They build so much everywhere that Premier Pain cultural heritage can be found e
 
 - [![JEILogo](https://github.com/user-attachments/assets/0b4b8215-c91f-4a3c-9758-9093975d4694)](https://modrinth.com/mod/jei)
 
+## Mod Content Related Note :
+
+- This mod has hadvencements but will not detailled here because they are explicite enough in game.
+- This mod add paint too, see vanilla creative tab for paint to get them specifically / place the bsic paint.
+
 ## Note :
 
 - I highly recommand to use JEI for getting recipes
