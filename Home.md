@@ -10,10 +10,6 @@ It adds blocks, beers, food, vegetation, biomes, adventure items and more !
 Check the contents table on the right of the page !
 ## Who are the Premier Pain ?
 
-Premier Pain is a villager philosophy which come from the first villager who craft more than some bread and became an adventurer. He was the first to protect his village and lead the way for better days and many follow him.
-
-They build so much everywhere that Premier Pain cultural heritage can be found easily now !
-
 -------------------------------
 ## Dependencies (These mods ARE needed) : 
 - [![terraBlenderLogo](https://github.com/user-attachments/assets/f288291c-8d47-4fea-9934-9261b4b0d854)](https://modrinth.com/mod/terrablender)
